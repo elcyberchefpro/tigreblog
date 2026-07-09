@@ -5,71 +5,107 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto | El Tigre</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <canvas id="particles-canvas"></canvas>
 
-    <nav>
-        <a href="index.html">Inicio</a>
-        <a href="biografia.html">Biografía</a>
-        <a href="historias.html">Historias</a>
-        <a href="servicios.html">Servicios</a>
-        <a href="contacto.html">Contacto</a>
+    <nav class="glass-nav">
+        <a href="index.html" class="nav-logo">🐯 EL TIGRE</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="biografia.html" class="nav-link">Biografía</a>
+            <a href="historias.html" class="nav-link">Historias</a>
+            <a href="servicios.html" class="nav-link">Servicios</a>
+            <a href="reviews.html" class="nav-link">Reviews</a>
+            <a href="contacto.html" class="nav-link active">Contacto</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
 
-    <header class="page-header">
-        <h1>✉️ Contacto</h1>
-        <p>Conectemos. Estoy en estos lugares:</p>
-    </header>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-link">Inicio</a>
+        <a href="biografia.html" class="mobile-link">Biografía</a>
+        <a href="historias.html" class="mobile-link">Historias</a>
+        <a href="servicios.html" class="mobile-link">Servicios</a>
+        <a href="reviews.html" class="mobile-link">Reviews</a>
+        <a href="contacto.html" class="mobile-link">Contacto</a>
+    </div>
 
-    <section class="container">
+    <section class="hero page-hero">
+        <div class="hero-bg-gradient"></div>
+        <div class="hero-content" style="max-width:100%;text-align:center;">
+            <div class="hero-badge reveal-item"><span class="badge-dot"></span>Respondó en menos de 48h</div>
+            <h1 class="hero-title reveal-item"><span class="title-line">Contacto</span></h1>
+            <p class="hero-description reveal-item" style="max-width:600px;margin:0 auto;">
+                Conectemos. Estoy en estos lugares. Elegí el que prefieras.
+            </p>
+        </div>
+        <div class="scroll-indicator"><span>Scroll</span><div class="scroll-line"></div></div>
+    </section>
+
+    <section class="section contacto-section">
         <div class="contact-grid">
-
-            <a href="https://instagram.com/TU_USUARIO" class="contact-item" target="_blank">
-                <span class="contact-icon">📸</span>
-                <span class="contact-name">Instagram</span>
-                <span class="contact-handle">@TU_USUARIO</span>
+            <a href="https://instagram.com/TU_USUARIO" class="contact-card glass-card reveal-item" target="_blank">
+                <span class="cc-icon">📸</span>
+                <span class="cc-name">Instagram</span>
+                <span class="cc-handle">@TU_USUARIO</span>
+                <div class="cc-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
             </a>
-
-            <a href="https://linkedin.com/in/TU_USUARIO" class="contact-item" target="_blank">
-                <span class="contact-icon">💼</span>
-                <span class="contact-name">LinkedIn</span>
-                <span class="contact-handle">/in/TU_USUARIO</span>
+            <a href="https://linkedin.com/in/TU_USUARIO" class="contact-card glass-card reveal-item" target="_blank">
+                <span class="cc-icon">💼</span>
+                <span class="cc-name">LinkedIn</span>
+                <span class="cc-handle">/in/TU_USUARIO</span>
+                <div class="cc-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
             </a>
-
-            <a href="https://twitter.com/TU_USUARIO" class="contact-item" target="_blank">
-                <span class="contact-icon">🐦</span>
-                <span class="contact-name">Twitter / X</span>
-                <span class="contact-handle">@TU_USUARIO</span>
+            <a href="https://twitter.com/TU_USUARIO" class="contact-card glass-card reveal-item" target="_blank">
+                <span class="cc-icon">🐦</span>
+                <span class="cc-name">Twitter / X</span>
+                <span class="cc-handle">@TU_USUARIO</span>
+                <div class="cc-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
             </a>
-
-            <a href="https://github.com/TU_USUARIO" class="contact-item" target="_blank">
-                <span class="contact-icon">🐙</span>
-                <span class="contact-name">GitHub</span>
-                <span class="contact-handle">github.com/TU_USUARIO</span>
+            <a href="https://github.com/TU_USUARIO" class="contact-card glass-card reveal-item" target="_blank">
+                <span class="cc-icon">🐙</span>
+                <span class="cc-name">GitHub</span>
+                <span class="cc-handle">github.com/TU_USUARIO</span>
+                <div class="cc-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
             </a>
-
-            <a href="mailto:tu@email.com" class="contact-item" target="_blank">
-                <span class="contact-icon">📧</span>
-                <span class="contact-name">Email</span>
-                <span class="contact-handle">tu@email.com</span>
+            <a href="mailto:tu@email.com" class="contact-card glass-card reveal-item" target="_blank">
+                <span class="cc-icon">📧</span>
+                <span class="cc-name">Email</span>
+                <span class="cc-handle">tu@email.com</span>
+                <div class="cc-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
             </a>
-
         </div>
 
-        <div class="contact-message">
+        <div class="contact-message glass-card reveal-item">
             <h2>¿Querés trabajar conmigo?</h2>
             <p>
-                Escribime por Instagram, LinkedIn o email.
-                Respondo en menos de 48 horas.
-                Si tenés un proyecto en mente, cuéntame de qué se trata
-                y te doy mi opinión.
+                Escribime por el canal que prefieras. Respondó en menos de 48 horas.
+                Si tenés un proyecto en mente, cuéntame de qué se trata y te doy mi opinión
+                sin compromiso.
             </p>
         </div>
     </section>
 
-    <footer>
-        <p>© 2026 El Tigre. Hecho con ❤️ y algo de código.</p>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">🐯 El Tigre</div>
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="biografia.html">Biografía</a>
+                <a href="historias.html">Historias</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="footer-copy">© 2026 El Tigre. Hecho con ❤️ y código.</div>
+        </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

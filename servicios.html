@@ -5,83 +5,146 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Servicios | El Tigre</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <canvas id="particles-canvas"></canvas>
 
-    <nav>
-        <a href="index.html">Inicio</a>
-        <a href="biografia.html">Biografía</a>
-        <a href="historias.html">Historias</a>
-        <a href="servicios.html">Servicios</a>
-        <a href="contacto.html">Contacto</a>
+    <nav class="glass-nav">
+        <a href="index.html" class="nav-logo">🐯 EL TIGRE</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="biografia.html" class="nav-link">Biografía</a>
+            <a href="historias.html" class="nav-link">Historias</a>
+            <a href="servicios.html" class="nav-link active">Servicios</a>
+            <a href="reviews.html" class="nav-link">Reviews</a>
+            <a href="contacto.html" class="nav-link">Contacto</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
 
-    <header class="page-header">
-        <h1>💻 Servicios</h1>
-        <p>Lo que puedo hacer por vos</p>
-    </header>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-link">Inicio</a>
+        <a href="biografia.html" class="mobile-link">Biografía</a>
+        <a href="historias.html" class="mobile-link">Historias</a>
+        <a href="servicios.html" class="mobile-link">Servicios</a>
+        <a href="reviews.html" class="mobile-link">Reviews</a>
+        <a href="contacto.html" class="mobile-link">Contacto</a>
+    </div>
 
-    <section class="container">
-        <div class="cards">
+    <section class="hero page-hero">
+        <div class="hero-bg-gradient"></div>
+        <div class="hero-content" style="max-width:100%;text-align:center;">
+            <div class="hero-badge reveal-item"><span class="badge-dot"></span>Lo que puedo hacer por vos</div>
+            <h1 class="hero-title reveal-item"><span class="title-line">Servicios</span></h1>
+            <p class="hero-description reveal-item" style="max-width:600px;margin:0 auto;">
+                Tres formas de trabajar juntos: desarrollo, orientación y formación.
+                Elegí la que necesites.
+            </p>
+        </div>
+        <div class="scroll-indicator"><span>Scroll</span><div class="scroll-line"></div></div>
+    </section>
+
+    <section class="section servicios-section">
+        <div class="servicios-grid">
 
             <!-- Servicio 1 -->
-            <div class="card service-card">
-                <h3>🖥️ Desarrollo de Software</h3>
-                <p>
-                    Construyo aplicaciones web, automatizaciones,
-                    scripts y herramientas digitales a tu medida.
+            <div class="servicio-card glass-card reveal-item">
+                <div class="sc-icon">🖥️</div>
+                <div class="sc-tag">Más popular</div>
+                <h2 class="sc-title">Desarrollo de Software</h2>
+                <p class="sc-desc">
+                    Construyo aplicaciones web, automatizaciones, scripts y herramientas
+                    digitales a tu medida. Si lo podés describir, lo puedo construir.
                 </p>
-                <ul>
+                <ul class="sc-list">
                     <li>Sitios y aplicaciones web</li>
                     <li>Automatizaciones con Python, JavaScript</li>
                     <li>APIs e integraciones</li>
                     <li>Corrección y mejora de código existente</li>
+                    <li>Landing pages y portfolios</li>
                 </ul>
-                <p class="price">Desde $XX USD por proyecto</p>
-                <a href="contacto.html" class="btn">Solicitar presupuesto →</a>
+                <div class="sc-price">Desde <strong>$XX USD</strong> / proyecto</div>
+                <a href="contacto.html" class="btn-primary" style="width:100%;justify-content:center;">
+                    Solicitar presupuesto
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
             </div>
 
             <!-- Servicio 2 -->
-            <div class="card service-card">
-                <h3>📚 Orientación Informática</h3>
-                <p>
-                    ¿Te sentís perdido con la tecnología? Te acompaño
-                    a entender, organizar y tomar mejores decisiones
-                    en el mundo digital.
+            <div class="servicio-card glass-card reveal-item">
+                <div class="sc-icon">📚</div>
+                <h2 class="sc-title">Orientación Informática</h2>
+                <p class="sc-desc">
+                    ¿Te sentís perdido con la tecnología? Te acompaño a entender,
+                    organizar y tomar mejores decisiones en el mundo digital.
                 </p>
-                <ul>
+                <ul class="sc-list">
                     <li>Asesorías 1 a 1 (videollamada)</li>
                     <li>Ayuda para elegir herramientas</li>
                     <li>Revisión de proyectos técnicos</li>
                     <li>Resolución de dudas específicas</li>
+                    <li>Planificación de proyectos tech</li>
                 </ul>
-                <p class="price">Sesión desde $XX USD</p>
-                <a href="contacto.html" class="btn">Agendar sesión →</a>
+                <div class="sc-price">Sesión desde <strong>$XX USD</strong></div>
+                <a href="contacto.html" class="btn-ghost" style="width:100%;justify-content:center;text-align:center;">
+                    Agendar sesión →
+                </a>
             </div>
 
             <!-- Servicio 3 -->
-            <div class="card service-card">
-                <h3>🎓 Cursos</h3>
-                <p>
-                    Aprendé programación y herramientas digitales
-                    desde cero, a tu ritmo, con contenido práctico.
+            <div class="servicio-card glass-card reveal-item">
+                <div class="sc-icon">🎓</div>
+                <h2 class="sc-title">Cursos</h2>
+                <p class="sc-desc">
+                    Aprendé programación y herramientas digitales desde cero,
+                    a tu ritmo, con contenido práctico y aplicable.
                 </p>
-                <ul>
+                <ul class="sc-list">
                     <li>Introducción a la programación</li>
                     <li>Python para principiantes</li>
                     <li>Cómo hacer tu primera página web</li>
+                    <li>Git y GitHub desde cero</li>
                     <li>[Agregá más cursos acá]</li>
                 </ul>
-                <p class="price">Cursos gratuitos y de pago</p>
-                <a href="contacto.html" class="btn">Ver cursos →</a>
+                <div class="sc-price">Gratuitos y de pago</div>
+                <a href="contacto.html" class="btn-ghost" style="width:100%;justify-content:center;text-align:center;">
+                    Ver cursos →
+                </a>
             </div>
 
         </div>
     </section>
 
-    <footer>
-        <p>© 2026 El Tigre. Hecho con ❤️ y algo de código.</p>
+    <section class="section cta-section reveal-item">
+        <div class="cta-content glass-card">
+            <h2>¿No sabés qué necesitás?</h2>
+            <p>Escribime y te ayudo a definirlo. Sin compromiso.</p>
+            <a href="contacto.html" class="btn-primary btn-large">
+                Consultar
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">🐯 El Tigre</div>
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="biografia.html">Biografía</a>
+                <a href="historias.html">Historias</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="footer-copy">© 2026 El Tigre. Hecho con ❤️ y código.</div>
+        </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

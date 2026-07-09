@@ -5,66 +5,129 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Historias | El Tigre</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <canvas id="particles-canvas"></canvas>
 
-    <nav>
-        <a href="index.html">Inicio</a>
-        <a href="biografia.html">Biografía</a>
-        <a href="historias.html">Historias</a>
-        <a href="servicios.html">Servicios</a>
-        <a href="contacto.html">Contacto</a>
+    <nav class="glass-nav">
+        <a href="index.html" class="nav-logo">🐯 EL TIGRE</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="biografia.html" class="nav-link">Biografía</a>
+            <a href="historias.html" class="nav-link active">Historias</a>
+            <a href="servicios.html" class="nav-link">Servicios</a>
+            <a href="reviews.html" class="nav-link">Reviews</a>
+            <a href="contacto.html" class="nav-link">Contacto</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
 
-    <header class="page-header">
-        <h1>📖 Historias</h1>
-        <p>Cuentos e ideas contados desde mi mirada</p>
-    </header>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-link">Inicio</a>
+        <a href="biografia.html" class="mobile-link">Biografía</a>
+        <a href="historias.html" class="mobile-link">Historias</a>
+        <a href="servicios.html" class="mobile-link">Servicios</a>
+        <a href="reviews.html" class="mobile-link">Reviews</a>
+        <a href="contacto.html" class="mobile-link">Contacto</a>
+    </div>
 
-    <section class="container">
-        <!-- Historia 1 -->
-        <article class="story">
-            <span class="story-date">Julio 2026</span>
-            <h2>Título de tu primera historia</h2>
-            <p>
-                [Escribí tu historia acá. Este es tu espacio para contar
-                lo que quieras, como quieras. No hay reglas.
-                Puede ser un recuerdo, un pensamiento, un cuento corto...]
+    <section class="hero page-hero">
+        <div class="hero-bg-gradient"></div>
+        <div class="hero-content" style="max-width:100%;text-align:center;">
+            <div class="hero-badge reveal-item"><span class="badge-dot"></span>Palabras que pedían ser escritas</div>
+            <h1 class="hero-title reveal-item"><span class="title-line">Historias</span></h1>
+            <p class="hero-description reveal-item" style="max-width:600px;margin:0 auto;">
+                Cuentos, reflexiones y fragmentos narrados desde mi perspectiva.
+                Sin filtro, sin edición, así como salen.
             </p>
-            <a href="#">Leer más →</a>
-        </article>
-
-        <hr>
-
-        <!-- Historia 2 -->
-        <article class="story">
-            <span class="story-date">Junio 2026</span>
-            <h2>Otra historia</h2>
-            <p>
-                [Tu historia va acá. Cada vez que quieras agregar
-                una historia nueva, copiá el bloque de article
-                y cambiá el contenido.]
-            </p>
-            <a href="#">Leer más →</a>
-        </article>
-
-        <hr>
-
-        <!-- Historia 3 -->
-        <article class="story">
-            <span class="story-date">Mayo 2026</span>
-            <h2>La primera historia</h2>
-            <p>
-                [Esta es tu colección. Con el tiempo vas a tener
-                un archivo de todo lo que escribiste.]
-            </p>
-            <a href="#">Leer más →</a>
-        </article>
+        </div>
+        <div class="scroll-indicator"><span>Scroll</span><div class="scroll-line"></div></div>
     </section>
 
-    <footer>
-        <p>© 2026 El Tigre. Hecho con ❤️ y algo de código.</p>
+    <section class="section historias-section">
+        <div class="historias-grid">
+
+            <!-- Historia 1 -->
+            <article class="historia-card glass-card reveal-item">
+                <div class="hc-header">
+                    <span class="hc-date">Julio 2026</span>
+                    <span class="hc-tag">📖 Cuento</span>
+                </div>
+                <h2 class="hc-title">Título de tu primera historia</h2>
+                <p class="hc-excerpt">
+                    [Escribí tu historia acá. Este es tu espacio para contar lo que quieras,
+                    como quieras. No hay reglas. Puede ser un recuerdo, un pensamiento,
+                    un cuento corto, una reflexión. Lo que sea que tengas para decir.]
+                </p>
+                <div class="hc-footer">
+                    <div class="review-author">
+                        <div class="author-avatar">🐯</div>
+                        <span>El Tigre</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Historia 2 -->
+            <article class="historia-card glass-card reveal-item">
+                <div class="hc-header">
+                    <span class="hc-date">Junio 2026</span>
+                    <span class="hc-tag">🌙 Reflexión</span>
+                </div>
+                <h2 class="hc-title">Otra historia</h2>
+                <p class="hc-excerpt">
+                    [Tu historia va acá. Cada vez que quieras agregar una historia nueva,
+                    creá un nuevo article-card con esta estructura.
+                    Podés cambiar la fecha, el tag y el contenido.]
+                </p>
+                <div class="hc-footer">
+                    <div class="review-author">
+                        <div class="author-avatar">🐯</div>
+                        <span>El Tigre</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Historia 3 -->
+            <article class="historia-card glass-card reveal-item">
+                <div class="hc-header">
+                    <span class="hc-date">Mayo 2026</span>
+                    <span class="hc-tag">📖 Cuento</span>
+                </div>
+                <h2 class="hc-title">La primera historia</h2>
+                <p class="hc-excerpt">
+                    [Esta es tu colección. Con el tiempo vas a tener un archivo de todo
+                    lo que escribiste. Tus historias, tus reglas, tu voz.]
+                </p>
+                <div class="hc-footer">
+                    <div class="review-author">
+                        <div class="author-avatar">🐯</div>
+                        <span>El Tigre</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">🐯 El Tigre</div>
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="biografia.html">Biografía</a>
+                <a href="historias.html">Historias</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="footer-copy">© 2026 El Tigre. Hecho con ❤️ y código.</div>
+        </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

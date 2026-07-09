@@ -5,62 +5,168 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Biografía | El Tigre</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <nav>
-        <a href="index.html">Inicio</a>
-        <a href="biografia.html">Biografía</a>
-        <a href="historias.html">Historias</a>
-        <a href="servicios.html">Servicios</a>
-        <a href="contacto.html">Contacto</a>
+    <canvas id="particles-canvas"></canvas>
+
+    <nav class="glass-nav">
+        <a href="index.html" class="nav-logo">🐯 EL TIGRE</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="biografia.html" class="nav-link active">Biografía</a>
+            <a href="historias.html" class="nav-link">Historias</a>
+            <a href="servicios.html" class="nav-link">Servicios</a>
+            <a href="reviews.html" class="nav-link">Reviews</a>
+            <a href="contacto.html" class="nav-link">Contacto</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
 
-    <header class="page-header">
-        <h1>📝 Biografía</h1>
-        <p>La historia detrás del nombre</p>
-    </header>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-link">Inicio</a>
+        <a href="biografia.html" class="mobile-link">Biografía</a>
+        <a href="historias.html" class="mobile-link">Historias</a>
+        <a href="servicios.html" class="mobile-link">Servicios</a>
+        <a href="reviews.html" class="mobile-link">Reviews</a>
+        <a href="contacto.html" class="mobile-link">Contacto</a>
+    </div>
 
-    <section class="container">
-        <div class="bio-content">
-            <h2>Hola, soy El Tigre</h2>
-
-            <p>
-                Nací y crecí en un mundo que cada vez dependía más de la tecnología,
-                y decidí que mejor era entenderla que solo consumirla.
+    <section class="hero page-hero">
+        <div class="hero-bg-gradient"></div>
+        <div class="hero-content" style="max-width:100%;text-align:center;">
+            <div class="hero-badge reveal-item"><span class="badge-dot"></span>La historia detrás del nombre</div>
+            <h1 class="hero-title reveal-item"><span class="title-line">Biografía</span></h1>
+            <p class="hero-description reveal-item" style="max-width:600px;margin:0 auto;">
+                Esto soy yo. Sin filtro, sin edición.
             </p>
+        </div>
+        <div class="scroll-indicator"><span>Scroll</span><div class="scroll-line"></div></div>
+    </section>
 
-            <p>
-                Soy desarrollador de software de día, contador de historias cuando cae el sol,
-                y guía para quienes se sienten perdidos en el mundo digital.
-            </p>
+    <section class="section bio-section">
+        <div class="bio-layout">
+            <div class="bio-sidebar reveal-item">
+                <div class="bio-avatar glass-card">
+                    <div class="avatar-placeholder">🐯</div>
+                    <h3>El Tigre</h3>
+                    <p>Desarrollador · Escritor · Guía</p>
+                    <div class="bio-tags">
+                        <span>#Software</span>
+                        <span>#Historias</span>
+                        <span>#Código</span>
+                    </div>
+                </div>
+                <div class="bio-stats glass-card reveal-item">
+                    <div class="bs-item">
+                        <span class="bs-num">3+</span>
+                        <span class="bs-label">Años de experiencia</span>
+                    </div>
+                    <div class="bs-item">
+                        <span class="bs-num">50+</span>
+                        <span class="bs-label">Proyectos</span>
+                    </div>
+                    <div class="bs-item">
+                        <span class="bs-num">20+</span>
+                        <span class="bs-label">Clientes</span>
+                    </div>
+                </div>
+            </div>
 
-            <h3>Lo que me define:</h3>
-            <ul>
-                <li>🎯 La precisión en el código y en las palabras</li>
-                <li>📚 Creo que escribir es pensar claramente</li>
-                <li>🤝 Me gusta ayudar a otros a crecer técnicamente</li>
-                <li>🌱 Siempre estoy aprendiendo algo nuevo</li>
-            </ul>
+            <div class="bio-content">
+                <div class="bio-block glass-card reveal-item">
+                    <h2>👋 Hola, soy El Tigre</h2>
+                    <p>
+                        Nací y crecí en un mundo que cada vez dependía más de la tecnología,
+                        y decidí que mejor era entenderla que solo consumirla. Mientras otros
+                        veían pantallas, yo quería saber cómo funcionaban por dentro.
+                    </p>
+                    <p>
+                        Soy desarrollador de software de día, contador de historias cuando cae el sol,
+                        y guía para quienes se sienten perdidos en el mundo digital.
+                    </p>
+                </div>
 
-            <h3>Mi formación:</h3>
-            <p>
-                [Acá poné tu formación, carreras, certificaciones.
-                Ejemplo: "Ingeniería en Sistemas, Universidad X, 2018-2023"]
-            </p>
+                <div class="bio-block glass-card reveal-item">
+                    <h2>🎯 Lo que me define</h2>
+                    <ul class="bio-list">
+                        <li>
+                            <span class="bl-icon">🎯</span>
+                            <span>La precisión en el código y en las palabras</span>
+                        </li>
+                        <li>
+                            <span class="bl-icon">📚</span>
+                            <span>Creo que escribir es pensar claramente</span>
+                        </li>
+                        <li>
+                            <span class="bl-icon">🤝</span>
+                            <span>Me gusta ayudar a otros a crecer técnicamente</span>
+                        </li>
+                        <li>
+                            <span class="bl-icon">🌱</span>
+                            <span>Siempre estoy aprendiendo algo nuevo</span>
+                        </li>
+                        <li>
+                            <span class="bl-icon">⚡</span>
+                            <span>Creo en la tecnología como herramienta de libertad</span>
+                        </li>
+                    </ul>
+                </div>
 
-            <h3>Lo que me apasiona:</h3>
-            <p>
-                [Escribí qué te gusta fuera del trabajo.
-                Ejemplo: "El café a las 6am, los libros de ciencia ficción,
-                las conversaciones largas y la música que te hace pensar."]
-            </p>
+                <div class="bio-block glass-card reveal-item">
+                    <h2>🎓 Mi formación</h2>
+                    <p>
+                        [Escribí acá tu formación, carreras, certificaciones.
+                        Ejemplo: "Ingeniería en Sistemas, Universidad X, 2018-2023"
+                        o cualquier otro dato que quieras compartir]
+                    </p>
+                </div>
+
+                <div class="bio-block glass-card reveal-item">
+                    <h2>❤️ Lo que me apasiona</h2>
+                    <p>
+                        [Escribí qué te gusta fuera del trabajo.
+                        El café a las 6am, los libros de ciencia ficción,
+                        las conversaciones largas, la música que te hace pensar.
+                        Todo lo que te hace humano más allá del código.]
+                    </p>
+                </div>
+
+                <div class="bio-block glass-card reveal-item">
+                    <h2>🚀 Mi filosofía</h2>
+                    <p>
+                        No creo en el código por el código. Creo en la tecnología
+                        como amplificador de lo humano. Cada herramienta que construyo
+                        tiene que servir para algo real, para alguien real.
+                    </p>
+                    <p>
+                        Y cada historia que escribo tiene que decir algo verdadero —
+                        aunque sea una verdad incómoda o medio rota.
+                    </p>
+                </div>
+            </div>
         </div>
     </section>
 
-    <footer>
-        <p>© 2026 El Tigre. Hecho con ❤️ y algo de código.</p>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">🐯 El Tigre</div>
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="biografia.html">Biografía</a>
+                <a href="historias.html">Historias</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="footer-copy">© 2026 El Tigre. Hecho con ❤️ y código.</div>
+        </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
